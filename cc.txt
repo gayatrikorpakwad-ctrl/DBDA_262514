@@ -1,0 +1,4 @@
+Cloud computing helps numbers of Programmers to access data from every corner of the World.
+It makes easier to work on different machines or platforms without installing and wasting memory of our machine.
+  accessing,Updating,Uploading data gets easy .
+  It provides three servies Saas,Paas and Iaas according to different user requirements.
